@@ -1,0 +1,8 @@
+.facebook, .twitter, .instagram{
+    transition: transform 0.3s ease-in-out;
+    transform: rotate(0deg);
+}
+.facebook:hover, .twitter:hover, .instagram:hover{
+    transform: rotate(360deg);
+    transition: transform 1s ease-in-out;
+}

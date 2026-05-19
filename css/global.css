@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    /* General color variable */
+    --primary-color: hsl(257, 40%, 49%);
+    --secondary-color: hsl(300, 69%, 71%);
+    --text: #fff;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family: poppins;
+}
+
+h1{
+  font-size: 38px;
+}
+
+p{
+  font-size: 17px;
+}
+
+/* Poppins font */
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  color: var(--text)
+}
+
+/* Open Sans */
+
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+/* Footer Attribution */
+.attribution { 
+  font-size: 1rem; 
+  text-align: center; 
+}
+.attribution a { 
+  color: var(--text);
+  text-decoration: none;
+}
